@@ -4,7 +4,7 @@ Bitcoin uses ECDSA and Schnorr signatures to authorize payments. Both rely on th
 
 We forked Bitcoin Core to build Qbitcoin, an independent blockchain with post-quantum transaction signatures. To spend QBIT, a wallet must sign with ML-DSA-87, as defined in NIST FIPS 204. [Qbitcoin spending rules](https://github.com/postquantumbtc/qbitcoin#spending-rules) · [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
 
-Anyone can run a full node to verify the chain. To produce a block, an authorized miner must complete SHA-256d proof of work and sign the block. [Network rules](https://github.com/postquantumbtc/qbitcoin/blob/main/doc/qbitcoin-networks.md)
+Anyone can mine QBIT or run a full node. Mainnet and Aden use **Deterministic Matrix Multiplication** for proof of work starting at block 1. Full nodes recompute the winning matrix product on a CPU and check its score against the difficulty target. [Network rules](https://github.com/postquantumbtc/qbitcoin/blob/main/doc/qbitcoin-networks.md) · [Proof of Neural Work specification](https://github.com/postquantumbtc/qbitcoin/blob/main/doc/ponw.md)
 
 Mainnet is the live QBIT network. Aden is the public testnet for trying a node, a wallet, or an integration. [Project website](https://postquantumbtc.org/) · [Mainnet explorer](https://explorer.postquantumbtc.org/) · [Aden explorer](https://explorer.postquantumbtc.org/aden/)
 
@@ -19,3 +19,11 @@ Mainnet is the live QBIT network. Aden is the public testnet for trying a node, 
 | [QBIT Swap](https://github.com/postquantumbtc/swap) | Explore how the service quotes and settles swaps between QBIT and other supported assets. |
 
 If you're building a wallet, the integration guide walks through deriving an address from a public key, checking it against test vectors, and sending a test payment on Aden. [Wallet integration guide](https://github.com/postquantumbtc/qbitcoin/blob/main/doc/qbitcoin-integration.md)
+
+## Donate
+
+| Network | Donation address |
+| --- | --- |
+| Bitcoin (BTC) | `bc1qhwtt256845kcdxeh3hqvulmaergh98wj9qnqpj` |
+| Ethereum (ETH) | `0x81f3b26ae18E9a90332B888C04dE93dBFd55b373` |
+| TRON (TRX) | `TRUjKpNMrx94vKP4rR39QrdxZrPT5dMPo3` |
